@@ -1,0 +1,70 @@
+# ==================== ENVIRONMENT VARIABLES ====================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# ==================== FIREBASE SERVICE ACCOUNT KEY ====================
+serviceAccountKey.json
+firebase-adminsdk-*.json
+*.json
+
+# ==================== BACKEND VIRTUAL ENVIRONMENT ====================
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==================== FRONTEND NODE MODULES ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==================== FRONTEND BUILD FILES ====================
+dist/
+build/
+.next/
+out/
+
+# ==================== IDE & EDITOR FILES ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==================== LOG FILES ====================
+*.log
+logs/
+
+# ==================== OS-SPECIFIC FILES ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== TEST COVERAGE ====================
+coverage/
+.coverage
+htmlcov/
+
+# ==================== FIREBASE FIRESTORE ====================
+firestore/
+firestore.rules
+firestore.indexes.json
+
+# ==================== OTHER ====================
+*.bak
+*.tmp
+*.cache
+.cache/
+
